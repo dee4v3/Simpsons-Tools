@@ -1,0 +1,19 @@
+schema_version = "1.0.0"
+
+id = "blender_shar"
+version = "1.0.0"
+name = "Simpsons: Hit & Run P3D Asset & Map Tools"
+tagline = "Import, edit, and export SHAR Pure3D (.p3d) assets and maps"
+maintainer = "SHAR Modern Tooling"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+platforms = ["windows-x64"]
+
+[permissions]
+files = "Read and write SHAR .p3d files and textures via p3d_bridge"

@@ -1,0 +1,32 @@
+# Visual Studio build outputs & intermediates
+Release/
+Debug/
+x64/
+Win32/
+.vs/
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.exp
+*.tlog
+*.log
+*.sbr
+*.bsc
+*.res
+*.user
+*.suo
+*.ipch
+*.lastbuildstate
+*.recipe
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
