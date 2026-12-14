@@ -24,10 +24,9 @@ Modern **Blender 4.3+** asset and map editor for *The Simpsons: Hit & Run* (`.p3
 ## Installation (Blender 4.3.2)
 
 ### Option A — Install from Disk (Recommended)
-1. Zip the `c:\ipworkingmain\Simpsons\tools\blender_shar` folder into `blender_shar.zip` (so `blender_shar/__init__.py` is inside the zip).
-2. In Blender 4.3.2, open **Edit → Preferences → Get Extensions** (or **Add-ons**), click the top-right drop-down menu (`⌄`), and choose **Install from Disk...**.
-3. Select `blender_shar.zip`.
-4. Verify the paths in the add-on Preferences:
+1. In Blender 4.3.2, open **Edit → Preferences → Get Extensions** (or **Add-ons**), click the top-right drop-down menu (`⌄`), and choose **Install from Disk...**.
+2. Select `blender_shar.zip`.
+3. Verify the paths in the add-on Preferences:
    - `p3d_bridge.exe Path`: `c:\ipworkingmain\Simpsons\tools\p3d_bridge\bin\p3d_bridge.exe`
    - `Pure3D CLI Tools Folder`: `c:\ipworkingmain\Simpsons\game\libs\pure3d\tools\commandline\bin`
 
